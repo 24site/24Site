@@ -1,4 +1,4 @@
-import './globals.css' // Ye line add karein
+import './globals.css' // Ye line sabse upar honi chahiye
 
 export default function RootLayout({
   children,
