@@ -1,4 +1,9 @@
-import './globals.css' // Ye line sabse upar honi chahiye
+import './globals.css'
+
+export const metadata = {
+  title: '24SITE',
+  description: 'Full Stack Website Developer',
+}
 
 export default function RootLayout({
   children,
