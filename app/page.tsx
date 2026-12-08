@@ -17,12 +17,13 @@ export default async function Home() {
         
         {/* Header Section */}
         <header className="text-center mb-16 mt-8">
-          <h1 className="text-5xl md:text-7xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-purple-400 to-pink-500 tracking-tight mb-4 drop-shadow-[0_0_15px_rgba(168,85,247,0.5)]">
-            DIGITAL DUKAAN
+          <h1 className="text-6xl md:text-8xl font-black text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-purple-400 to-pink-500 tracking-tighter mb-4 drop-shadow-[0_0_20px_rgba(168,85,247,0.6)] uppercase">
+            24SITE
           </h1>
-          <p className="text-gray-400 text-lg md:text-xl font-light tracking-wide">
-            Step into the future of premium digital products.
+          <p className="text-gray-400 text-lg md:text-xl font-light tracking-widest uppercase">
+            Premium Digital Store
           </p>
+          <div className="h-1 w-24 bg-gradient-to-r from-cyan-400 to-purple-500 mx-auto mt-6 rounded-full"></div>
         </header>
 
         {/* Products Grid */}
@@ -60,7 +61,7 @@ export default async function Home() {
             ))
           ) : (
             <div className="col-span-full text-center py-20 bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl">
-              <p className="text-gray-400 text-xl">No products found. Please add products in Supabase.</p>
+              <p className="text-gray-400 text-xl font-light">Abhi koi product nahi hai. Naye products jald aa rahe hain!</p>
             </div>
           )}
         </div>
